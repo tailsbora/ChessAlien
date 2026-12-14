@@ -25,15 +25,18 @@ Requires Python 3.10+ and [Stockfish](https://stockfishchess.org/download/).
 git clone https://github.com/tailsbora/ChessAlien.git
 cd ChessAlien
 python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
+.venv\Scripts\python -m pip install -r requirements.txt
 ```
 Put the Stockfish `.exe` in an `engines` folder inside the project (or on your PATH, or set `STOCKFISH_PATH`), then run `run.bat`.
+
+If Windows blocks `run.bat` or a venv `.exe` ("Application Control policy"), start it with `.venv\Scripts\python -m alienbot`,
+or install without a venv: `python -m pip install --user -r requirements.txt` then `python -m alienbot`.
 
 **macOS / Linux**
 ```sh
 git clone https://github.com/tailsbora/ChessAlien.git
 cd ChessAlien
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
 brew install stockfish        # macOS      |   sudo apt install stockfish   # Debian / Ubuntu
 ./run.sh
 ```

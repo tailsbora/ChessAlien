@@ -1,3 +1,8 @@
 @echo off
 cd /d "%~dp0"
-".venv\Scripts\pythonw.exe" -m alienbot
+if exist ".venv\Scripts\pythonw.exe" (
+    ".venv\Scripts\pythonw.exe" -m alienbot
+) else (
+    pythonw -m alienbot
+)
+if errorlevel 1 python -m alienbot
