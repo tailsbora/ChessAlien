@@ -1,0 +1,8 @@
+.venv/
+data/
+dist/
+engines/
+models/alienbot_v1_backup.pt
+__pycache__/
+*.pyc
+.pytest_cache/

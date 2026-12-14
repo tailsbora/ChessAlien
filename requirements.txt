@@ -1,0 +1,12 @@
+PySide6
+numpy
+opencv-python
+mss
+pillow
+chess
+zstandard
+pytest
+pywin32; sys_platform == "win32"
+pynput; sys_platform != "win32"
+# optional: only for the human-like neural net / training (Stockfish needs none of it)
+# torch
